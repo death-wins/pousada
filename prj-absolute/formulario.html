@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faça sua Reserva</title>
+    <link rel="stylesheet" href="css/formulario.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <nav class="nav67">
+        <div>
+            <img src="images/chat.png" alt="Logo">
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburguer-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <ul>
+            <li>
+                <a href="acomodações.html">Acomodações</a>
+            </li>
+            <li>
+                <a href="index.html">reservas</a>
+            </li>
+            <li>
+                <a href="index.html">home</a>
+            </li>
+            <li>
+                <a href="eventos.html">eventos</a>
+            </li>
+        </ul>
+
+        <div class="contato">
+            <a href="formulario.html">nos contate!</a>
+        </div>
+    </nav>
+    
+
+    <section>
+        <div class="container">
+            <h1 class="tit">Faça sua Reserva</h1>
+            <p>Preencha os campos abaixo para solicitar seu orçamento.</p>
+
+            <form id="formReserva" onsubmit="calcular(event)">
+
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required>
+
+                <label for="data">Data da hospedagem:</label>
+                <input type="date" id="data" required>
+
+                <label>Gênero:</label>
+                <div class="opcoes">
+                    <label><input type="radio" name="genero" value="Masculino" required> Masculino</label>
+                    <label><input type="radio" name="genero" value="Feminino"> Feminino</label>
+                    <label><input type="radio" name="genero" value="Outro"> Outro</label>
+                </div>
+
+                <label for="suite">Escolha sua suíte:</label>
+                <select id="suite" required>
+                    <option value="6967">Suite master - R$ 6967 </option>
+                    <option value="6769">Suite plus - R$ 6769</option>
+                    <option value="6969">Suite luxo - R$ 6969 </option>
+                    <option value="4242">Suite basic- R$ 4242 </option>
+                    <option value="5890">Suite tradicional - R$ 5890</option>
+                    <option value="6290">Suite dojo - R$ 6290</option>
+                    <option value="6490">Suite jardim- R$ 6490</option>
+                </select>
+
+                <label for="diarias">Número de diárias:</label>
+                <input type="number" id="diarias" min="1" value="1" required>
+
+                <label>Adicionais:</label>
+                <div class="opcoes">
+                    <label>
+                        <input type="checkbox" name="adicional" value="25">
+                        Café da manhã - R$ 25,00
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="adicional" value="40">
+                        Almoço - R$ 40,00
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="adicional" value="45">
+                        Jantar - R$ 45,00
+                    </label>
+                </div>
+
+                <button type="submit">Enviar e calcular orçamento</button>
+
+            </form>
+
+            <div id="resultado" class="resultado">
+            </div>
+        </div>
+
+    </section>
+    <footer class="footer67">
+        <div class="footer-blabla">
+            <div class="footer-section">
+                <h3 class="footer-titulo">SOBRE</h3>
+                <p class="footer-blabla">Performance, estilo e exclusividade em uma experiência única de hospedagem.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-titulo">CONTATO</h3>
+                <p class="footer-blabla">(11) 696769-6942</p>
+                <p class="footer-blabla">contato@extrupicios.com.br</p>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-titulo">ENDEREÇO</h3>
+                <p class="footer-blabla">Rua belterra 291, Santo amaro</p>
+                <p class="footer-blabla">São Paulo - SP</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">© 2026 Absolute - Pousada de Luxo</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
